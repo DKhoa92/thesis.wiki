@@ -1,5 +1,15 @@
 # Tổng quan
 
+## Các công nghệ sử dụng ở Backend
+| **Công nghệ**         | **Link tham khảo**                                                                                                       | **Ghi chú**                                                                                                                                                                                             |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| NestJS                | https://docs.nestjs.com/                                                                                                 | Backend framework cho JavaScript                                                                                                                                                                        |
+| NestJS/CRUD           | Github: https://github.com/gid-oss/dataui-nestjs-crud </br> Documentation: https://gid-oss.github.io/dataui-nestjs-crud/ | Thư viện hỗ trợ tạo các tác vụ CRUD cho NestJS: </br> - Tạo tự động các endpoint CRUD </br> - Hỗ trợ các chức năng filtering, sorting, pagination, relation,  </br> - Cung cấp tài liệu Swagger tự động |
+| OpenAPI Specification | https://swagger.io/specification/                                                                                        | Xây dựng tài liệu hướng dẫn dùng API                                                                                                                                                                    |
+| MySQL                 | https://dev.mysql.com/doc/                                                                                               | Cơ sở dữ liệu chính                                                                                                                                                                                     |
+| MinIO                 | https://min.io/docs/minio/kubernetes/upstream/                                                                           | Quản lý lưu trữ file. Dùng cho lưu media (hình ảnh, âm thanh, video)                                                                                                                                    |
+
+
 ## Thiết kế cơ sở dữ liệu
 
 * Người dùng
